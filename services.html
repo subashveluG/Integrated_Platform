@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Unified Platform</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header (Same as index) -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home1.html">
+                <i class="bi bi-layers-fill me-2"></i>Unified<span class="text-secondary">Platform</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="home1.html">Home 1</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="home2.html">Home 2</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pricing.html">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Products
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="saas.html">SaaS Tools</a></li>
+                                <li><a class="dropdown-item" href="shop.html">Shop</a></li>
+                                <li><a class="dropdown-item" href="learning.html">Learning</a></li>
+                                <li><a class="dropdown-item" href="community.html">Community</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2">
+                        <button id="theme-toggle" class="btn btn-link nav-link"><i class="bi bi-moon-fill"></i></button>
+                        <a href="login.html" class="btn btn-outline-primary btn-sm px-3">Login</a>
+                        <a href="signup.html" class="btn btn-primary btn-sm px-3">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero-section text-center py-5 mb-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold text-white">Our Services</h1>
+            <p class="lead text-white opacity-75">Comprehensive solutions for every aspect of your business.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="mb-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-primary mb-3"><i class="bi bi-cart-check-fill"></i></div>
+                        <h5 class="card-title fw-bold">E-Commerce</h5>
+                        <p class="card-text text-muted small">Full-featured online store with inventory management and
+                            payment gateways.</p>
+                        <a href="shop.html" class="btn btn-sm btn-outline-primary mt-auto">Go to Shop</a>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-secondary mb-3"><i class="bi bi-cloud-check-fill"></i></div>
+                        <h5 class="card-title fw-bold">SaaS Solutions</h5>
+                        <p class="card-text text-muted small">Cloud-based software tools to streamline your workflow.
+                        </p>
+                        <a href="saas.html" class="btn btn-sm btn-outline-secondary mt-auto">View Tools</a>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-tertiary mb-3"><i class="bi bi-mortarboard-fill"></i></div>
+                        <h5 class="card-title fw-bold">Online Learning</h5>
+                        <p class="card-text text-muted small">Create, sell, and manage courses with our LMS platform.
+                        </p>
+                        <a href="learning.html" class="btn btn-sm btn-outline-warning mt-auto text-dark">Start
+                            Learning</a>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-primary mb-3"><i class="bi bi-people-fill"></i></div>
+                        <h5 class="card-title fw-bold">Community</h5>
+                        <p class="card-text text-muted small">Build a thriving community with forums, groups, and
+                            profiles.</p>
+                        <a href="community.html" class="btn btn-sm btn-outline-primary mt-auto">Join Now</a>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-secondary mb-3"><i class="bi bi-calendar-check-fill"></i></div>
+                        <h5 class="card-title fw-bold">Booking System</h5>
+                        <p class="card-text text-muted small">Allow clients to book appointments and manage your
+                            schedule.</p>
+                        <a href="booking.html" class="btn btn-sm btn-outline-secondary mt-auto">Book Now</a>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-tertiary mb-3"><i class="bi bi-file-earmark-text-fill"></i></div>
+                        <h5 class="card-title fw-bold">Client Portal</h5>
+                        <p class="card-text text-muted small">Secure area for clients to view invoices, files, and
+                            project status.</p>
+                        <a href="portal.html" class="btn btn-sm btn-outline-warning mt-auto text-dark">Client LogIn</a>
+                    </div>
+                </div>
+                <!-- Service 7 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-primary mb-3"><i class="bi bi-bar-chart-fill"></i></div>
+                        <h5 class="card-title fw-bold">Analytics</h5>
+                        <p class="card-text text-muted small">Deep insights into your business performance and growth.
+                        </p>
+                        <a href="dashboard.html" class="btn btn-sm btn-outline-primary mt-auto">View Stats</a>
+                    </div>
+                </div>
+                <!-- Service 8 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-3 pt-4 text-center">
+                        <div class="display-4 text-secondary mb-3"><i class="bi bi-shield-lock-fill"></i></div>
+                        <h5 class="card-title fw-bold">Security</h5>
+                        <p class="card-text text-muted small">Enterprise-grade security to protect your data and users.
+                        </p>
+                        <a href="#" class="btn btn-sm btn-outline-secondary mt-auto">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index) -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <a class="navbar-brand d-block mb-3" href="index.html">
+                        <i class="bi bi-layers-fill me-2"></i>Unified<span class="text-secondary">Platform</span>
+                    </a>
+                    <p class="text-muted small">The all-in-one solution for your digital business needs. Integrated,
+                        powerful, and easy to use.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#"><i class="bi bi-facebook text-secondary fs-5"></i></a>
+                        <a href="#"><i class="bi bi-twitter text-secondary fs-5"></i></a>
+                        <a href="#"><i class="bi bi-instagram text-secondary fs-5"></i></a>
+                        <a href="#"><i class="bi bi-linkedin text-secondary fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 footer-links">
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 footer-links">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="contact.html">Contact Support</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="docs.html">Documentation</a></li>
+                        <li><a href="status.html">System Status</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 footer-links">
+                    <h5>Newsletter</h5>
+                    <p class="small text-muted">Subscribe to get the latest updates and news.</p>
+                    <form>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Enter email" aria-label="Email">
+                            <button class="btn btn-primary" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="d-flex justify-content-between align-items-center">
+                <p class="small text-muted mb-0">&copy; 2026 Unified Platform. All rights reserved.</p>
+                <button id="scrollTopBtn" class="btn btn-secondary btn-sm" style="display: none;"><i
+                        class="bi bi-arrow-up"></i> Top</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Unified Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Specific Dashboard Styles not in global yet */
+        .sidebar-heading {
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="d-flex" id="wrapper">
+        <!-- Sidebar -->
+        <div class="border-end bg-white" id="sidebar-wrapper">
+            <div class="sidebar-heading border-bottom bg-light">
+                <a class="navbar-brand text-decoration-none" href="home1.html">
+                    <i class="bi bi-layers-fill me-2 text-primary"></i>Unified
+                </a>
+            </div>
+            <div class="list-group list-group-flush">
+                <a class="list-group-item list-group-item-action list-group-item-light p-3 active"
+                    href="dashboard.html"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="booking.html"><i
+                        class="bi bi-calendar-event me-2"></i>Booking</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="portal.html"><i
+                        class="bi bi-folder2-open me-2"></i>Client Portal</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="saas.html"><i
+                        class="bi bi-grid-1x2 me-2"></i>SaaS Tools</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="shop.html"><i
+                        class="bi bi-shop me-2"></i>Shop</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="learning.html"><i
+                        class="bi bi-mortarboard me-2"></i>Learning</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="community.html"><i
+                        class="bi bi-people me-2"></i>Community</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3" href="admin.html"><i
+                        class="bi bi-gear me-2"></i>Admin</a>
+                <div class="border-top mt-3 pt-3">
+                    <a class="list-group-item list-group-item-action list-group-item-light p-3 text-danger"
+                        href="index.html"><i class="bi bi-box-arrow-right me-2"></i>Logout</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page Content -->
+        <div id="page-content-wrapper">
+            <!-- Top navigation-->
+            <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+                <div class="container-fluid">
+                    <button class="btn btn-primary" id="sidebarToggle"><i class="bi bi-list"></i></button>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation"><span
+                            class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mt-2 mt-lg-0 align-items-center">
+                            <li class="nav-item">
+                                <a class="nav-link" href="home1.html">Home 1</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="home2.html">Home 2</a>
+                            </li>
+                            <li class="nav-item">
+                                <button id="theme-toggle" class="btn btn-link nav-link"><i
+                                        class="bi bi-moon-fill"></i></button>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <img src="https://placehold.co/30x30" class="rounded-circle me-1" alt="User"> User
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="#">Profile</a>
+                                    <a class="dropdown-item" href="#">Settings</a>
+                                    <div class="dropdown-divider"></div>
+                                    <a class="dropdown-item" href="index.html">Logout</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Dashboard Content -->
+            <div class="container-fluid p-4">
+                <h2 class="fs-2 fw-bold mb-4">Dashboard Overview</h2>
+
+                <!-- Stats Cards -->
+                <div class="row g-4 mb-4">
+                    <div class="col-md-3">
+                        <div class="card p-3 shadow-sm border-start border-4 border-primary">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1 small text-uppercase fw-bold">Total Earnings</p>
+                                    <h4 class="fw-bold mb-0">$40,000</h4>
+                                </div>
+                                <div class="fs-1 text-primary opacity-25"><i class="bi bi-currency-dollar"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card p-3 shadow-sm border-start border-4 border-success">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1 small text-uppercase fw-bold">Total Orders</p>
+                                    <h4 class="fw-bold mb-0">215</h4>
+                                </div>
+                                <div class="fs-1 text-success opacity-25"><i class="bi bi-bag-check"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card p-3 shadow-sm border-start border-4 border-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1 small text-uppercase fw-bold">Active Courses</p>
+                                    <h4 class="fw-bold mb-0">12</h4>
+                                </div>
+                                <div class="fs-1 text-info opacity-25"><i class="bi bi-book"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card p-3 shadow-sm border-start border-4 border-warning">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1 small text-uppercase fw-bold">Pending Requests</p>
+                                    <h4 class="fw-bold mb-0">18</h4>
+                                </div>
+                                <div class="fs-1 text-warning opacity-25"><i class="bi bi-chat-left-dots"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity / Tables -->
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="card shadow-sm">
+                            <div class="card-header bg-white py-3">
+                                <h5 class="mb-0 fw-bold">Recent Orders</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle">
+                                        <thead>
+                                            <tr>
+                                                <th>Order ID</th>
+                                                <th>Customer</th>
+                                                <th>Item</th>
+                                                <th>Status</th>
+                                                <th>Amount</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>#SK2540</td>
+                                                <td>Neal Matthews</td>
+                                                <td>Web Development Course</td>
+                                                <td><span class="badge bg-success">Paid</span></td>
+                                                <td>$199.00</td>
+                                            </tr>
+                                            <tr>
+                                                <td>#SK2541</td>
+                                                <td>Jamal Burnett</td>
+                                                <td>SaaS Subscription (Pro)</td>
+                                                <td><span class="badge bg-warning text-dark">Pending</span></td>
+                                                <td>$29.00</td>
+                                            </tr>
+                                            <tr>
+                                                <td>#SK2542</td>
+                                                <td>Juan Mitchell</td>
+                                                <td>Consulting Hour</td>
+                                                <td><span class="badge bg-danger">Failed</span></td>
+                                                <td>$150.00</td>
+                                            </tr>
+                                            <tr>
+                                                <td>#SK2543</td>
+                                                <td>Barry Patterson</td>
+                                                <td>Design Assets Pack</td>
+                                                <td><span class="badge bg-success">Paid</span></td>
+                                                <td>$45.00</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card shadow-sm">
+                            <div class="card-header bg-white py-3">
+                                <h5 class="mb-0 fw-bold">Messages</h5>
+                            </div>
+                            <div class="list-group list-group-flush">
+                                <a href="#" class="list-group-item list-group-item-action">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-1">New User Signup</h6>
+                                        <small>3 days ago</small>
+                                    </div>
+                                    <p class="mb-1 small text-muted">A new user has registered via the campaign.</p>
+                                </a>
+                                <a href="#" class="list-group-item list-group-item-action">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-1">Server Alert</h6>
+                                        <small class="text-danger">Now</small>
+                                    </div>
+                                    <p class="mb-1 small text-muted">High CPU usage detected on Node 4.</p>
+                                </a>
+                                <a href="#" class="list-group-item list-group-item-action">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-1">Payment Received</h6>
+                                        <small>2 hours ago</small>
+                                    </div>
+                                    <p class="mb-1 small text-muted">You received a payment of $199.00.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
